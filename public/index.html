@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crew — Agent Orchestration</title>
+  <link rel="stylesheet" href="/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header>
+    <h1>Crew</h1>
+    <div class="controls">
+      <div class="status-dot" id="status-dot"></div>
+      <select id="spec-select">
+        <option value="">Loading specs...</option>
+      </select>
+      <button id="start-btn" disabled>Start</button>
+    </div>
+  </header>
+  <main>
+    <div id="canvas-container">
+      <canvas id="crew-canvas"></canvas>
+      <div id="agent-detail">
+        <div class="detail-header">
+          <span id="detail-name">Agent</span>
+          <button id="detail-close">&times;</button>
+        </div>
+        <div class="detail-section">
+          <div class="detail-label">Task</div>
+          <div id="detail-task">—</div>
+        </div>
+        <div class="detail-section">
+          <div class="detail-label">Status</div>
+          <div id="detail-status">—</div>
+        </div>
+        <div class="detail-section">
+          <div class="detail-label">Files</div>
+          <div id="detail-files"></div>
+        </div>
+        <div class="detail-section detail-section-grow">
+          <div class="detail-label">Output</div>
+          <div id="detail-logs"></div>
+        </div>
+      </div>
+    </div>
+    <div id="log-panel">
+      <div class="log-header">Event Log</div>
+      <div id="log-entries"></div>
+    </div>
+  </main>
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>
